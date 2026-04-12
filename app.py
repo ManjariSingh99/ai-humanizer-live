@@ -3,6 +3,9 @@ import gradio as gr
 from ai_engine.detector import AIDetector
 from ai_engine.rewrite_engine import RewriteEngine
 
+import warnings
+warnings.filterwarnings("ignore")
+
 # Initialize once (IMPORTANT for performance)
 detector = AIDetector()
 rewriter = RewriteEngine(detector)
@@ -61,6 +64,6 @@ interface = gr.Interface(
 
 
 if __name__ == "__main__":
-    interface.launch(server_name="0.0.0.0", server_port=7860)
+    interface.launch(server_name="0.0.0.0", server_port=7860, ssr_mode=False)
     # interface.launch(share=True)   
     # interface.launch()
