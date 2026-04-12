@@ -43,11 +43,8 @@ A live, interactive version of the AI Content Humanization System deployed using
 ai-humanizer-live/
 
 ├── app.py # Gradio app entry point
-
 ├── ai_engine/ # Detection + rewrite logic
-
 ├── requirements.txt
-
 └── README.md
 
 
