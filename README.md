@@ -1,26 +1,86 @@
----
-title: AI Content Humanizer
-emoji: 🤖
-colorFrom: blue
-colorTo: green
-sdk: gradio
-sdk_version: "6.11.0" 
-python_version: "3.10"
-app_file: app.py
-pinned: false
+# 🚀 AI Content Humanizer (Live Demo)
+
+A live, interactive version of the AI Content Humanization System deployed using Hugging Face Spaces.
+
 ---
 
+## 🌐 Live App
 
-# AI Content Humanizer
+👉 https://huggingface.co/spaces/ManjariSingh99/ai-humanizer
 
-This app detects AI-generated text and rewrites it to make it more human-like.
+---
 
-## Features
-- AI Detection (AI score, perplexity, repetition)
-- Intelligent rewriting using T5 model
-- Decision-based processing pipeline
+## 🧠 What This Demo Does
 
-## Usage
-1. Enter your text
-2. View AI score and analysis
-3. Get rewritten humanized output
+- Detects whether input text is AI-generated
+- Calculates:
+  - AI Score
+  - Perplexity
+  - Repetition
+- Rewrites text to make it more human-like
+
+---
+
+## ✨ Features
+
+- Real-time AI detection
+- Transformer-based rewriting
+- Clean interactive UI (Gradio)
+- Lightweight deployment
+
+---
+
+## ⚙️ Tech Stack
+
+- **Frontend/UI:** Gradio
+- **ML Models:** Hugging Face Transformers
+- **Backend Logic:** Python
+- **Deployment:** Hugging Face Spaces
+
+---
+
+## 📂 Project Structure
+ai-humanizer-live/
+
+├── app.py # Gradio app entry point
+
+├── ai_engine/ # Detection + rewrite logic
+
+├── requirements.txt
+
+└── README.md
+
+
+---
+
+## 🚧 Project Status
+
+This is a **work-in-progress prototype**:
+
+- Continuously improving detection accuracy
+- Refining rewrite quality
+- Exploring optimization strategies
+
+---
+
+## 📌 Note
+
+This repo contains only the **deployment version** of the project.
+
+👉 Full system (Django backend + architecture):
+[Main Repository](https://https://github.com/ManjariSingh99/AI_HUMANIZER)
+
+---
+
+## 👨‍💻 Author
+
+Built as part of hands-on learning in:
+- AI systems engineering
+- Backend development
+- Model deployment
+
+---
+
+## 💡 Feedback
+
+Suggestions and feedback are always welcome as the system evolves.
