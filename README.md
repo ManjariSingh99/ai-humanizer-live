@@ -54,7 +54,7 @@ This is a **work-in-progress prototype**:
 This repo contains only the **deployment version** of the project.
 
 👉 Full system (Django backend + architecture):
-[Main Repository](github.com/ManjariSingh99/AI_HUMANIZER)
+[Main Repository](https://github.com/ManjariSingh99/AI_HUMANIZER)
 
 ---
 
